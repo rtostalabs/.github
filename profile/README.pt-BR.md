@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/rtostalabs/.github/main/profile/images/logo.svg" width="88" alt=""></p>
+<p align="center"><img src="https://raw.githubusercontent.com/rtostalabs/.github/main/profile/images/rtostalabs-logo.svg" width="88" alt=""></p>
 
 <h1 align="center">RTosta Labs</h1>
 
